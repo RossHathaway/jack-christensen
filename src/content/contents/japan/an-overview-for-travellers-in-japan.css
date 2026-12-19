@@ -11,3 +11,7 @@
     .page-an-overview-for-travellers-in-japan #quote-1 footer {
         margin-left: auto;
     }
+    .page-an-overview-for-travellers-in-japan .attribution {
+        text-align: right;
+        margin-top: 0;
+    }
