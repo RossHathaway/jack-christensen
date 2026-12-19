@@ -1,0 +1,9 @@
+.page-favorite-japanese-sayings .centered {
+  text-align: center;
+}
+
+/* Blank line between the "PLEASE SEND" request and the address, as on the
+   printed handout. */
+.page-favorite-japanese-sayings .centered + .centered {
+  margin-block-start: 1lh;
+}
